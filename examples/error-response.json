@@ -1,0 +1,12 @@
+{
+  "error": {
+    "code": "PERMISSION_DENIED",
+    "status": 403,
+    "message": "You are not authorised to enter scores for this subject.",
+    "details": {
+      "userId": "uid_subjectteacher_kwame",
+      "attemptedSubjectId": "subject_science",
+      "assignedSubjects": ["subject_math", "subject_english"]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "documentPath": "scores/student_001_subject_math_term_2026T2",
+    "data": {
+      "studentId": "student_001",
+      "subjectId": "subject_math",
+      "termId": "term_2026T2",
+      "rawScore": 78,
+      "enteredBy": "uid_classmaster_samuel",
+      "enteredAt": "2026-07-24T14:32:00Z"
+    }
+  },
+  {
+    "documentPath": "scores/student_002_subject_math_term_2026T2",
+    "data": {
+      "studentId": "student_002",
+      "subjectId": "subject_math",
+      "termId": "term_2026T2",
+      "rawScore": 91,
+      "enteredBy": "uid_classmaster_samuel",
+      "enteredAt": "2026-07-24T14:32:00Z"
+    }
+  }
+]

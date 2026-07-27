@@ -1,0 +1,14 @@
+﻿[
+  {
+    "studentId": "student_001",
+    "subjectId": "subject_math",
+    "termId": "term_2026T2",
+    "rawScore": 78
+  },
+  {
+    "studentId": "student_002",
+    "subjectId": "subject_math",
+    "termId": "term_2026T2",
+    "rawScore": 91
+  }
+]
